@@ -1,0 +1,28 @@
+{
+  "name": "plataforma-educativa-historias",
+  "version": "1.0.0",
+  "description": "Plataforma educativa basada en historias reales con IA",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [
+    "educacion",
+    "historias",
+    "ia",
+    "plataforma"
+  ],
+  "author": "Juan Pablo Migani",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.2"
+  }
+}
